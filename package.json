@@ -12,6 +12,6 @@
     "test:ci-scripts": "node --test scripts/ci/*.test.mjs"
   },
   "devDependencies": {
-    "nx": "^24.1.0"
+    "nx": "^24.1.1"
   }
 }
